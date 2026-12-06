@@ -22,7 +22,7 @@ I'm an undergraduate BIT(Hons) student exploring software development through ha
 - Interested in UI/UX and creative problem-solving
 - Always curious about building something new
 
-###Technologies & Tools
+### Technologies & Tools
 
 **Currently working with**
 - C++
@@ -54,9 +54,9 @@ implementation, and improving my programming skills through development(vibe cod
 ---
 
 <p align="center">
-  <i>"Learning, building, breaking things, and learning again."</i>
+  <i>"Learning, building things, breaking, learning again, and a lot of chaotic fun</i>
 </p>
 
 <p align="center">
-  Thanks for visiting! .u.
+  Thanks for stopping by! .u.
 </p>
