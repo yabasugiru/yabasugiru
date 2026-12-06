@@ -13,7 +13,8 @@
 
 ### About Me
 
-I'm an undergraduate BIT(Hons) student exploring software development through hands-on projects and continuous learning... .u. 
+I'm an undergraduate BIT(Hons) student exploring software development through hands-on projects and continuous learning.
+Still figuring things out... .u. 
 
 - Studying Bachelor of Information Technology (Hons)
 - Interested in software engineering and programming
