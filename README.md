@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**yabasugiru/yabasugiru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey, I'm yabasugiru 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Student Developer | Software Development Enthusiast
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building things, experimenting with ideas, and learning through code.
+</p>
+
+---
+
+### About Me
+
+I'm an undergraduate BIT(Hons) student exploring software development through hands-on projects and continuous learning... .u. 
+
+- Studying Bachelor of Information Technology (Hons)
+- Interested in software engineering and programming
+- Currently working on a 2D shooter game using C++ and SFML
+- Exploring web development, app development, and AI/ML
+- Interested in UI/UX and creative problem-solving
+- Always curious about building something new
+
+###Technologies & Tools
+
+**Currently working with**
+- C++
+- SFML
+
+**Areas I'm exploring**
+- Web Development
+- Application Development
+- Artificial Intelligence & Machine Learning
+- UI/UX Design
+
+### Current Project
+**2D Shooter Game**
+A personal game development project built using C++ and SFML....
+Currently experimenting with game mechanics(hella fun),
+implementation, and improving my programming skills through development(vibe coded >w<)
+
+### What I'm Working Towards
+- Building practical software projects
+- Improving my programming fundamentals
+- Learning software engineering workflows
+- Exploring different areas of technology
+- Creating projects that reflect my growth as a developer
+
+### Find Me Around the Web
+- GitHub: [@yabasugiru](https://github.com/yabasugiru)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/joel-ghalan-a98798454/)
+
+---
+
+<p align="center">
+  <i>"Learning, building, breaking things, and learning again."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting! .u.
+</p>
